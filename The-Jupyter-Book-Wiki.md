@@ -17,7 +17,7 @@ book:
 
 Because the new Jupyter Book uses *only* Python to build your book, you don't need the full structure of a Jekyll website in your book's repository (e.g. the `_include`, `assets/` etc folders). Instead, you only need 3 things in book's repository:
 
-* Your book content (e.g. `myfile.md`, intro.ipynb`)
+* Your book content (e.g. `myfile.md`, `intro.ipynb`)
 * Your Table of Contents file (`_toc.yml`)
 * (optional) your book's configuration file (`_config.yml`)
 
@@ -59,7 +59,7 @@ The structure of your book's `_config.yml` file is slightly different in order t
 
 ### Table of Contents structure
 
-The structure of your book's `_toc.yml` file is also slightly different. In particular, the `url:` key is now called `path:`. See [the new table of contents documentation](https://jupyterbook.org/customize/toc.html) for more information on this file.
+The structure of your book's `_toc.yml` file is also slightly different. In particular, the `url:` key is now called `file:`. See [the new table of contents documentation](https://jupyterbook.org/customize/toc.html) for more information on this file. `url:` is now reserved for adding *external links* to your TOC.
 
 Here's what an **old jupyter book TOC looks like**:
 
